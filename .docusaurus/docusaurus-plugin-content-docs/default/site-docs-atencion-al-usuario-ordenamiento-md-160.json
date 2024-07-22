@@ -1,0 +1,26 @@
+{
+  "id": "Atención al usuario/Ordenamiento",
+  "title": "Ordenamiento",
+  "description": "Módulo dedicado a administración de los ordenamietos de pacientes su creación, eliminación y modificación.",
+  "source": "@site/docs/Atención al usuario/Ordenamiento.md",
+  "sourceDirName": "Atención al usuario",
+  "slug": "/Atención al usuario/Ordenamiento",
+  "permalink": "/Atención al usuario/Ordenamiento",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Acceso",
+    "permalink": "/Atención al usuario/Acceso"
+  },
+  "next": {
+    "title": "Historia Clinica",
+    "permalink": "/category/historia-clinica"
+  }
+}

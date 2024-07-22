@@ -1,0 +1,228 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "Asistencial/Asistencial",
+              "path": "/Asistencial/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Asistencial/Historia Clinica/Alertas",
+              "path": "/Asistencial/Historia Clinica/Alertas",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Asistencial/Historia Clinica/Anamnesis",
+              "path": "/Asistencial/Historia Clinica/Anamnesis",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Asistencial/Historia Clinica/Antecedentes",
+              "path": "/Asistencial/Historia Clinica/Antecedentes",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Asistencial/Historia Clinica/Conducta",
+              "path": "/Asistencial/Historia Clinica/Conducta",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Asistencial/Historia Clinica/Configuración de Programa",
+              "path": "/Asistencial/Historia Clinica/Configuración de Programa",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Asistencial/Historia Clinica/Ejemplos",
+              "path": "/Asistencial/Historia Clinica/Ejemplos",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Asistencial/Historia Clinica/Hábitos de Gestion de Riesgo",
+              "path": "/Asistencial/Historia Clinica/Hábitos de Gestion de Riesgo",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Asistencial/Historia Clinica/Impresión Diagnostica",
+              "path": "/Asistencial/Historia Clinica/Impresión Diagnostica",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Asistencial/Historia Clinica/Paraclinicos",
+              "path": "/Asistencial/Historia Clinica/Paraclinicos",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Asistencial/Historia Clinica/PromocionYMantenimiento/Adolecencia",
+              "path": "/Asistencial/Historia Clinica/PromocionYMantenimiento/Adolecencia",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Asistencial/Historia Clinica/PromocionYMantenimiento/Infancia",
+              "path": "/Asistencial/Historia Clinica/PromocionYMantenimiento/Infancia",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Asistencial/Historia Clinica/PromocionYMantenimiento/Primera Infancia",
+              "path": "/Asistencial/Historia Clinica/PromocionYMantenimiento/Primera Infancia",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Asistencial/Historia Clinica/PromocionYMantenimiento/Promoción y Mantenimiento",
+              "path": "/Asistencial/Historia Clinica/PromocionYMantenimiento/Promoción y Mantenimiento",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Asistencial/Historia Clinica/Revisión por Sistemas y Examén Fisico",
+              "path": "/Asistencial/Historia Clinica/Revisión por Sistemas y Examén Fisico",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Asistencial/Historia Clinica/Seleccion de programas",
+              "path": "/Asistencial/Historia Clinica/Seleccion de programas",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Asistencial/Reimpresion HC",
+              "path": "/Asistencial/Reimpresion HC",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Atención al usuario/Acceso",
+              "path": "/Atención al usuario/Acceso",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Atención al usuario/Ordenamiento",
+              "path": "/Atención al usuario/Ordenamiento",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Configuración/Cargue de consulta no presencial",
+              "path": "/Configuración/Cargue de consulta no presencial",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Configuración/Cargue Poblacion",
+              "path": "/Configuración/Cargue Poblacion",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Configuración/Contratos",
+              "path": "/Configuración/Contratos",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Configuración/Cups",
+              "path": "/Configuración/Cups",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Configuración/Eps",
+              "path": "/Configuración/Eps",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Configuración/Medicamentos",
+              "path": "/Configuración/Medicamentos",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Configuración/Parametrización CUPS Tiempos",
+              "path": "/Configuración/Parametrización CUPS Tiempos",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Configuración/Poblacion",
+              "path": "/Configuración/Poblacion",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Configuración/Profesionales",
+              "path": "/Configuración/Profesionales",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Configuración/Red Prestadores",
+              "path": "/Configuración/Red Prestadores",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Configuración/Resoluciones",
+              "path": "/Configuración/Resoluciones",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Configuración/Sectores Ciudades",
+              "path": "/Configuración/Sectores Ciudades",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Configuración/Sectores Prestador",
+              "path": "/Configuración/Sectores Prestador",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Configuración/Sectores Sede",
+              "path": "/Configuración/Sectores Sede",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Configuración/Sede",
+              "path": "/Configuración/Sede",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "Configuración/Vademecum",
+              "path": "/Configuración/Vademecum",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/configuración",
+              "path": "/category/configuración",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/atención-al-usuario",
+              "path": "/category/atención-al-usuario",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/historia-clinica",
+              "path": "/category/historia-clinica",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "/category/historia-clinica-1",
+              "path": "/category/historia-clinica-1",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

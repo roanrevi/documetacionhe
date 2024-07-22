@@ -1,0 +1,26 @@
+{
+  "id": "Configuración/Etiquetas",
+  "title": "Etiquetas",
+  "description": "",
+  "source": "@site/docs/Configuración/Etiquetas.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Etiquetas",
+  "permalink": "/Configuración/Etiquetas",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 10,
+  "frontMatter": {
+    "sidebar_position": 10
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Red prestadores",
+    "permalink": "/Configuración/Red Prestadores"
+  },
+  "next": {
+    "title": "Medicamentos",
+    "permalink": "/Configuración/Medicamentos"
+  }
+}

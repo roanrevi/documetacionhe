@@ -1,0 +1,23 @@
+{
+  "id": "Configuración/Sede copy 3",
+  "title": "Sede copy 3",
+  "description": "",
+  "source": "@site/docs/Configuración/Sede copy 3.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Sede copy 3",
+  "permalink": "/Configuración/Sede copy 3",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Sede copy 2",
+    "permalink": "/Configuración/Sede copy 2"
+  },
+  "next": {
+    "title": "Sede",
+    "permalink": "/Configuración/Sede"
+  }
+}

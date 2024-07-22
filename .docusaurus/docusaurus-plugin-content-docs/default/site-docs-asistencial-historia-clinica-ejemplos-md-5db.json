@@ -1,0 +1,23 @@
+{
+  "id": "Asistencial/Historia Clinica/Ejemplos",
+  "title": "Ejemplos",
+  "description": "En el caso de VIH y TBC, se requiere información adicional para identificar si el paciente está inscrito en el programa respectivo. Si la respuesta es afirmativa, solo es necesario llenar la casilla de \"Especifique\". Si no está en el programa, habrá una opción para informar si desea remitir al paciente al programa adecuado.",
+  "source": "@site/docs/Asistencial/Historia Clinica/Ejemplos.md",
+  "sourceDirName": "Asistencial/Historia Clinica",
+  "slug": "/Asistencial/Historia Clinica/Ejemplos",
+  "permalink": "/Asistencial/Historia Clinica/Ejemplos",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Alertas",
+    "permalink": "/Asistencial/Historia Clinica/Alertas"
+  },
+  "next": {
+    "title": "Promoción y Mantenimiento",
+    "permalink": "/Asistencial/Historia Clinica/PromocionYMantenimiento/Promoción y Mantenimiento"
+  }
+}

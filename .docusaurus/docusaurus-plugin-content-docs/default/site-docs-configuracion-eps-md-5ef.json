@@ -1,0 +1,26 @@
+{
+  "id": "Configuración/Eps",
+  "title": "EPS",
+  "description": "Módulo dedicado a administración y parametrización de la información de las EPS agregando, editando e inactivandolas del software.",
+  "source": "@site/docs/Configuración/Eps.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Eps",
+  "permalink": "/Configuración/Eps",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 8,
+  "frontMatter": {
+    "sidebar_position": 8
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Vademecum",
+    "permalink": "/Configuración/Vademecum"
+  },
+  "next": {
+    "title": "Red prestadores",
+    "permalink": "/Configuración/Red Prestadores"
+  }
+}

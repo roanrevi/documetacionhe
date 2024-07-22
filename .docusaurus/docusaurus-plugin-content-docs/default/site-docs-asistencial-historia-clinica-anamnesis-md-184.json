@@ -1,0 +1,26 @@
+{
+  "id": "Asistencial/Historia Clinica/Anamnesis",
+  "title": "Anamnesis",
+  "description": "Introducción",
+  "source": "@site/docs/Asistencial/Historia Clinica/Anamnesis.md",
+  "sourceDirName": "Asistencial/Historia Clinica",
+  "slug": "/Asistencial/Historia Clinica/Anamnesis",
+  "permalink": "/Asistencial/Historia Clinica/Anamnesis",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Seleccion de programas",
+    "permalink": "/Asistencial/Historia Clinica/Seleccion de programas"
+  },
+  "next": {
+    "title": "Antecedentes",
+    "permalink": "/Asistencial/Historia Clinica/Antecedentes"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "Configuración/Sectores Prestador",
+  "title": "Sectores Prestador",
+  "description": "Módulo dedicado a administración y parametrización de la información de los distintos sectores donde se encuentran los prestadores.",
+  "source": "@site/docs/Configuración/Sectores Prestador.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Sectores Prestador",
+  "permalink": "/Configuración/Sectores Prestador",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 14,
+  "frontMatter": {
+    "sidebar_position": 14
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Sectores Sede",
+    "permalink": "/Configuración/Sectores Sede"
+  },
+  "next": {
+    "title": "Cargue Población",
+    "permalink": "/Configuración/Cargue Poblacion"
+  }
+}

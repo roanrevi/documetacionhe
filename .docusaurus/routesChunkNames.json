@@ -1,0 +1,224 @@
+{
+  "/__docusaurus/debug-5ff": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/config-5ba": {
+    "__comp": "__comp---theme-debug-config-23-a-2ff",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/content-a2b": {
+    "__comp": "__comp---theme-debug-contentba-8-ce7",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    },
+    "__props": "__props---docusaurus-debug-content-3-c-0-be2"
+  },
+  "/__docusaurus/debug/globalData-c3c": {
+    "__comp": "__comp---theme-debug-global-dataede-0fa",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/metadata-156": {
+    "__comp": "__comp---theme-debug-site-metadata-68-e-3d4",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/registry-88c": {
+    "__comp": "__comp---theme-debug-registry-679-501",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/__docusaurus/debug/routes-000": {
+    "__comp": "__comp---theme-debug-routes-946-699",
+    "__context": {
+      "plugin": "plugin---docusaurus-debugb-38-ad3"
+    }
+  },
+  "/search-822": {
+    "__comp": "__comp---theme-search-page-1-a-4-d6f",
+    "__context": {
+      "plugin": "plugin---search-138-688"
+    }
+  },
+  "/-007": {
+    "__comp": "__comp---theme-docs-root-5-e-9-0b6",
+    "__context": {
+      "plugin": "plugin---aba-d70"
+    }
+  },
+  "/-06c": {
+    "__comp": "__comp---theme-doc-version-roota-7-b-5de",
+    "__props": "__props---22-d-307"
+  },
+  "/-9cf": {
+    "__comp": "__comp---theme-doc-roota-94-67a"
+  },
+  "/Asistencial/-b2b": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---asistencial-d-8-f-e70"
+  },
+  "/Asistencial/Historia Clinica/Alertas-f6d": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---asistencial-historia-clinica-alertas-4-e-1-96c"
+  },
+  "/Asistencial/Historia Clinica/Anamnesis-2fe": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---asistencial-historia-clinica-anamnesis-184-63d"
+  },
+  "/Asistencial/Historia Clinica/Antecedentes-4bd": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---asistencial-historia-clinica-antecedenteseb-4-1fd"
+  },
+  "/Asistencial/Historia Clinica/Conducta-6c2": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---asistencial-historia-clinica-conductaf-5-d-501"
+  },
+  "/Asistencial/Historia Clinica/Configuración de Programa-6e4": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---asistencial-historia-clinica-configuracion-de-programa-60-b-0c7"
+  },
+  "/Asistencial/Historia Clinica/Ejemplos-a57": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---asistencial-historia-clinica-ejemplos-5-db-89c"
+  },
+  "/Asistencial/Historia Clinica/Hábitos de Gestion de Riesgo-b0d": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---asistencial-historia-clinica-habitos-de-gestion-de-riesgo-86-c-85a"
+  },
+  "/Asistencial/Historia Clinica/Impresión Diagnostica-499": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---asistencial-historia-clinica-impresion-diagnostica-20-e-7b5"
+  },
+  "/Asistencial/Historia Clinica/Paraclinicos-ebc": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---asistencial-historia-clinica-paraclinicosfa-0-c2c"
+  },
+  "/Asistencial/Historia Clinica/PromocionYMantenimiento/Adolecencia-193": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---asistencial-historia-clinica-promocion-y-mantenimiento-adolecenciabd-6-9e4"
+  },
+  "/Asistencial/Historia Clinica/PromocionYMantenimiento/Infancia-963": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---asistencial-historia-clinica-promocion-y-mantenimiento-infancia-845-7a6"
+  },
+  "/Asistencial/Historia Clinica/PromocionYMantenimiento/Primera Infancia-537": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---asistencial-historia-clinica-promocion-y-mantenimiento-primera-infanciab-95-071"
+  },
+  "/Asistencial/Historia Clinica/PromocionYMantenimiento/Promoción y Mantenimiento-34f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---asistencial-historia-clinica-promocion-y-mantenimiento-promocion-y-mantenimientoa-86-31a"
+  },
+  "/Asistencial/Historia Clinica/Revisión por Sistemas y Examén Fisico-767": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---asistencial-historia-clinica-revision-por-sistemas-y-examen-fisicobc-1-b6e"
+  },
+  "/Asistencial/Historia Clinica/Seleccion de programas-5a2": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---asistencial-historia-clinica-seleccion-de-programas-6-f-3-09e"
+  },
+  "/Asistencial/Reimpresion HC-9e5": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---asistencial-reimpresion-hc-3-c-0-96c"
+  },
+  "/Atención al usuario/Acceso-f1d": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---atencion-al-usuario-acceso-2-fa-d6a"
+  },
+  "/Atención al usuario/Ordenamiento-9af": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---atencion-al-usuario-ordenamiento-160-692"
+  },
+  "/category/atención-al-usuario-d66": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---category-atencion-al-usuario-492-e22"
+  },
+  "/category/configuración-874": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---category-configuracion-89-c-68f"
+  },
+  "/category/historia-clinica-f08": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---category-historia-clinicaa-63-806"
+  },
+  "/category/historia-clinica-1-df7": {
+    "__comp": "__comp---theme-doc-category-generated-index-page-14-e-640",
+    "__props": "__props---category-historia-clinica-1760-c06"
+  },
+  "/Configuración/Cargue de consulta no presencial-986": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---configuracion-cargue-de-consulta-no-presencial-208-3a4"
+  },
+  "/Configuración/Cargue Poblacion-a67": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---configuracion-cargue-poblacion-62-e-75e"
+  },
+  "/Configuración/Contratos-db5": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---configuracion-contratos-357-879"
+  },
+  "/Configuración/Cups-fc2": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---configuracion-cupsa-9-e-910"
+  },
+  "/Configuración/Eps-f64": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---configuracion-eps-5-ef-4a9"
+  },
+  "/Configuración/Medicamentos-22f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---configuracion-medicamentos-11-a-d57"
+  },
+  "/Configuración/Parametrización CUPS Tiempos-a7f": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---configuracion-parametrizacion-cups-tiempos-430-ddb"
+  },
+  "/Configuración/Poblacion-9f8": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---configuracion-poblacionfcc-1cd"
+  },
+  "/Configuración/Profesionales-f68": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---configuracion-profesionales-6-c-6-7de"
+  },
+  "/Configuración/Red Prestadores-34a": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---configuracion-red-prestadoresf-65-a80"
+  },
+  "/Configuración/Resoluciones-fa2": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---configuracion-resoluciones-9-f-6-c3e"
+  },
+  "/Configuración/Sectores Ciudades-049": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---configuracion-sectores-ciudadesd-79-cee"
+  },
+  "/Configuración/Sectores Prestador-2b5": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---configuracion-sectores-prestadore-49-4e7"
+  },
+  "/Configuración/Sectores Sede-e46": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---configuracion-sectores-sedec-4-f-be8"
+  },
+  "/Configuración/Sede-a51": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---configuracion-sede-341-37f"
+  },
+  "/Configuración/Vademecum-7f3": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---configuracion-vademecum-9-ba-f6f"
+  },
+  "/-fc9": {
+    "__comp": "__comp---theme-doc-item-178-a40",
+    "content": "content---0-e-3-279"
+  }
+}

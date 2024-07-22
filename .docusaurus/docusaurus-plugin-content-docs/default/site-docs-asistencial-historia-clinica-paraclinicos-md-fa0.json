@@ -1,0 +1,26 @@
+{
+  "id": "Asistencial/Historia Clinica/Paraclinicos",
+  "title": "Paraclinicos",
+  "description": "Introducción",
+  "source": "@site/docs/Asistencial/Historia Clinica/Paraclinicos.md",
+  "sourceDirName": "Asistencial/Historia Clinica",
+  "slug": "/Asistencial/Historia Clinica/Paraclinicos",
+  "permalink": "/Asistencial/Historia Clinica/Paraclinicos",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "sidebar_position": 6
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Revisión por Sistemas y Examén Fisico",
+    "permalink": "/Asistencial/Historia Clinica/Revisión por Sistemas y Examén Fisico"
+  },
+  "next": {
+    "title": "Impresión Diagnostica",
+    "permalink": "/Asistencial/Historia Clinica/Impresión Diagnostica"
+  }
+}

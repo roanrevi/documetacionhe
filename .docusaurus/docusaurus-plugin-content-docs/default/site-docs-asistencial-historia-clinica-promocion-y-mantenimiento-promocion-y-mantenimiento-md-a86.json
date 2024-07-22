@@ -1,0 +1,26 @@
+{
+  "id": "Asistencial/Historia Clinica/PromocionYMantenimiento/Promoción y Mantenimiento",
+  "title": "Promoción y Mantenimiento",
+  "description": "Introducción",
+  "source": "@site/docs/Asistencial/Historia Clinica/PromocionYMantenimiento/Promoción y Mantenimiento.md",
+  "sourceDirName": "Asistencial/Historia Clinica/PromocionYMantenimiento",
+  "slug": "/Asistencial/Historia Clinica/PromocionYMantenimiento/Promoción y Mantenimiento",
+  "permalink": "/Asistencial/Historia Clinica/PromocionYMantenimiento/Promoción y Mantenimiento",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 12,
+  "frontMatter": {
+    "sidebar_position": 12
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Ejemplos",
+    "permalink": "/Asistencial/Historia Clinica/Ejemplos"
+  },
+  "next": {
+    "title": "Primera Infancia",
+    "permalink": "/Asistencial/Historia Clinica/PromocionYMantenimiento/Primera Infancia"
+  }
+}

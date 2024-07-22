@@ -1,0 +1,23 @@
+{
+  "id": "intro",
+  "title": "Comenzando con Everest",
+  "description": "Introducción",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/",
+  "permalink": "/",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "sidebar_position": 0,
+    "slug": "/"
+  },
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "Configuración",
+    "permalink": "/category/configuración"
+  }
+}

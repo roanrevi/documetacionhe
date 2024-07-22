@@ -1,0 +1,26 @@
+{
+  "id": "Configuración/Parametrización CUPS Canasta",
+  "title": "Parametrización CUPS Canasta",
+  "description": "",
+  "source": "@site/docs/Configuración/Parametrización CUPS Canasta.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Parametrización CUPS Canasta",
+  "permalink": "/Configuración/Parametrización CUPS Canasta",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 21,
+  "frontMatter": {
+    "sidebar_position": 21
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Parametrización CUPS Tiempos",
+    "permalink": "/Configuración/Parametrización CUPS Tiempos"
+  },
+  "next": {
+    "title": "Atención al usuario",
+    "permalink": "/category/atención-al-usuario"
+  }
+}

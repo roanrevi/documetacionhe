@@ -1,0 +1,26 @@
+{
+  "id": "Configuración/Red Prestadores",
+  "title": "Red prestadores",
+  "description": "Módulo dedicado a administración de información de los prestadores, modificación, inscripción, edición e inactivación de estos, teniendo en cuenta las relaciones existentes entre los contratos y el prestador.",
+  "source": "@site/docs/Configuración/Red Prestadores.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Red Prestadores",
+  "permalink": "/Configuración/Red Prestadores",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 9,
+  "frontMatter": {
+    "sidebar_position": 9
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "EPS",
+    "permalink": "/Configuración/Eps"
+  },
+  "next": {
+    "title": "Medicamentos",
+    "permalink": "/Configuración/Medicamentos"
+  }
+}

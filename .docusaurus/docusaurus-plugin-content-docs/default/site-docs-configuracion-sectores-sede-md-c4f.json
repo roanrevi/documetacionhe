@@ -1,0 +1,26 @@
+{
+  "id": "Configuración/Sectores Sede",
+  "title": "Sectores Sede",
+  "description": "Módulo dedicado a administración y parametrización de la información de los distintos sectores de la ciudades agregandolos, editandolos y inactivandolos del software.",
+  "source": "@site/docs/Configuración/Sectores Sede.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Sectores Sede",
+  "permalink": "/Configuración/Sectores Sede",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 13,
+  "frontMatter": {
+    "sidebar_position": 13
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Sectores Ciudades",
+    "permalink": "/Configuración/Sectores Ciudades"
+  },
+  "next": {
+    "title": "Sectores Prestador",
+    "permalink": "/Configuración/Sectores Prestador"
+  }
+}

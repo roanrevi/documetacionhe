@@ -1,0 +1,26 @@
+{
+  "id": "Atención al usuario/Autorización de evento",
+  "title": "Autorización de evento",
+  "description": "pruebas gifts rodrigo",
+  "source": "@site/docs/Atención al usuario/Autorización de evento.md",
+  "sourceDirName": "Atención al usuario",
+  "slug": "/Atención al usuario/Autorización de evento",
+  "permalink": "/Atención al usuario/Autorización de evento",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Ordenamiento",
+    "permalink": "/Atención al usuario/Ordenamiento"
+  },
+  "next": {
+    "title": "Historia Clinica",
+    "permalink": "/category/historia-clinica"
+  }
+}

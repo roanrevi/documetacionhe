@@ -1,0 +1,26 @@
+{
+  "id": "Asistencial/Historia Clinica/Seleccion de programas",
+  "title": "Seleccion de programas",
+  "description": "En esta pagina aprenderás:",
+  "source": "@site/docs/Asistencial/Historia Clinica/Seleccion de programas.md",
+  "sourceDirName": "Asistencial/Historia Clinica",
+  "slug": "/Asistencial/Historia Clinica/Seleccion de programas",
+  "permalink": "/Asistencial/Historia Clinica/Seleccion de programas",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1.5,
+  "frontMatter": {
+    "sidebar_position": 1.5
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Historia Clinica",
+    "permalink": "/category/historia-clinica-1"
+  },
+  "next": {
+    "title": "Anamnesis",
+    "permalink": "/Asistencial/Historia Clinica/Anamnesis"
+  }
+}

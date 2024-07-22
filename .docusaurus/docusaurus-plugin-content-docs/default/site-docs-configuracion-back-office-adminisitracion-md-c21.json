@@ -1,0 +1,26 @@
+{
+  "id": "Configuración/Back Office Adminisitración",
+  "title": "Back Office Adminisitración",
+  "description": "",
+  "source": "@site/docs/Configuración/Back Office Adminisitración.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Back Office Adminisitración",
+  "permalink": "/Configuración/Back Office Adminisitración",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 18,
+  "frontMatter": {
+    "sidebar_position": 18
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Cantidad cup",
+    "permalink": "/Configuración/Cantidad cup"
+  },
+  "next": {
+    "title": "Cargue de consulta no presencial",
+    "permalink": "/Configuración/Cargue de consulta no presencial"
+  }
+}

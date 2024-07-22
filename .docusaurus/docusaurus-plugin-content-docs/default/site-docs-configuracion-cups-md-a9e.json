@@ -1,0 +1,26 @@
+{
+  "id": "Configuración/Cups",
+  "title": "Cups",
+  "description": "Módulo dedicado a administración de información de cups, modificación de cups, inscripción, edición e inactivación de los mismos.",
+  "source": "@site/docs/Configuración/Cups.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Cups",
+  "permalink": "/Configuración/Cups",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "sidebar_position": 6
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Resoluciones",
+    "permalink": "/Configuración/Resoluciones"
+  },
+  "next": {
+    "title": "Vademecum",
+    "permalink": "/Configuración/Vademecum"
+  }
+}

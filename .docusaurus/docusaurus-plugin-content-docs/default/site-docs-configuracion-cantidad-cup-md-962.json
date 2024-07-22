@@ -1,0 +1,26 @@
+{
+  "id": "Configuración/Cantidad cup",
+  "title": "Cantidad cup",
+  "description": "",
+  "source": "@site/docs/Configuración/Cantidad cup.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Cantidad cup",
+  "permalink": "/Configuración/Cantidad cup",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 17,
+  "frontMatter": {
+    "sidebar_position": 17
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Usuarios en sedes",
+    "permalink": "/Configuración/Usuarios en sedes"
+  },
+  "next": {
+    "title": "Cargue de consulta no presencial",
+    "permalink": "/Configuración/Cargue de consulta no presencial"
+  }
+}

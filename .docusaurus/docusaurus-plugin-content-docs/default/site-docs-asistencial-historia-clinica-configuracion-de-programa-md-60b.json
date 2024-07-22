@@ -1,0 +1,26 @@
+{
+  "id": "Asistencial/Historia Clinica/Configuración de Programa",
+  "title": "Configuración de Programa",
+  "description": "Introducción",
+  "source": "@site/docs/Asistencial/Historia Clinica/Configuración de Programa.md",
+  "sourceDirName": "Asistencial/Historia Clinica",
+  "slug": "/Asistencial/Historia Clinica/Configuración de Programa",
+  "permalink": "/Asistencial/Historia Clinica/Configuración de Programa",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 9,
+  "frontMatter": {
+    "sidebar_position": 9
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Conducta",
+    "permalink": "/Asistencial/Historia Clinica/Conducta"
+  },
+  "next": {
+    "title": "Alertas",
+    "permalink": "/Asistencial/Historia Clinica/Alertas"
+  }
+}

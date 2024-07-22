@@ -1,0 +1,26 @@
+{
+  "id": "Asistencial/Historia Clinica/Revisión por Sistemas y Examén Fisico",
+  "title": "Revisión por Sistemas y Examén Fisico",
+  "description": "Introducción",
+  "source": "@site/docs/Asistencial/Historia Clinica/Revisión por Sistemas y Examén Fisico.md",
+  "sourceDirName": "Asistencial/Historia Clinica",
+  "slug": "/Asistencial/Historia Clinica/Revisión por Sistemas y Examén Fisico",
+  "permalink": "/Asistencial/Historia Clinica/Revisión por Sistemas y Examén Fisico",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Hábitos de Gestion de Riesgo",
+    "permalink": "/Asistencial/Historia Clinica/Hábitos de Gestion de Riesgo"
+  },
+  "next": {
+    "title": "Paraclinicos",
+    "permalink": "/Asistencial/Historia Clinica/Paraclinicos"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "Configuración/Usuarios en sedes",
+  "title": "Usuarios en sedes",
+  "description": "",
+  "source": "@site/docs/Configuración/Usuarios en sedes.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Usuarios en sedes",
+  "permalink": "/Configuración/Usuarios en sedes",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 16,
+  "frontMatter": {
+    "sidebar_position": 16
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Cargue Población",
+    "permalink": "/Configuración/Cargue Poblacion"
+  },
+  "next": {
+    "title": "Cargue de consulta no presencial",
+    "permalink": "/Configuración/Cargue de consulta no presencial"
+  }
+}

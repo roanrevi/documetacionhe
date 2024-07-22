@@ -1,0 +1,23 @@
+{
+  "id": "Configuración/Sede copy 6",
+  "title": "Sede copy 6",
+  "description": "",
+  "source": "@site/docs/Configuración/Sede copy 6.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Sede copy 6",
+  "permalink": "/Configuración/Sede copy 6",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Resoluciones",
+    "permalink": "/Configuración/Resoluciones"
+  },
+  "next": {
+    "title": "Sede copy",
+    "permalink": "/Configuración/Sede copy"
+  }
+}

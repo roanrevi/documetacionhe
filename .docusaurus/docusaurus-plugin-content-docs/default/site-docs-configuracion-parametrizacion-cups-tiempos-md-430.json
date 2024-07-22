@@ -1,0 +1,26 @@
+{
+  "id": "Configuración/Parametrización CUPS Tiempos",
+  "title": "Parametrización CUPS Tiempos",
+  "description": "Módulo dedicado a la parametrización de tiempos quirurgicos.",
+  "source": "@site/docs/Configuración/Parametrización CUPS Tiempos.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Parametrización CUPS Tiempos",
+  "permalink": "/Configuración/Parametrización CUPS Tiempos",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 20,
+  "frontMatter": {
+    "sidebar_position": 20
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Cargue de consulta no presencial",
+    "permalink": "/Configuración/Cargue de consulta no presencial"
+  },
+  "next": {
+    "title": "Atención al usuario",
+    "permalink": "/category/atención-al-usuario"
+  }
+}

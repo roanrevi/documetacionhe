@@ -1,0 +1,23 @@
+{
+  "id": "Configuración/Parametrización",
+  "title": "Parametrización",
+  "description": "",
+  "source": "@site/docs/Configuración/Parametrización.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Parametrización",
+  "permalink": "/Configuración/Parametrización",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Parametrización CUPS Tiempos",
+    "permalink": "/Configuración/Parametrización CUPS Tiempos"
+  },
+  "next": {
+    "title": "Poblacion",
+    "permalink": "/Configuración/Poblacion"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "Configuración/Vademecum",
+  "title": "Vademecum",
+  "description": "Módulo dedicado a administración y parametrización de la información de los Vademecum agregando, editando y borrando los mismos.",
+  "source": "@site/docs/Configuración/Vademecum.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Vademecum",
+  "permalink": "/Configuración/Vademecum",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 7,
+  "frontMatter": {
+    "sidebar_position": 7
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Cups",
+    "permalink": "/Configuración/Cups"
+  },
+  "next": {
+    "title": "EPS",
+    "permalink": "/Configuración/Eps"
+  }
+}

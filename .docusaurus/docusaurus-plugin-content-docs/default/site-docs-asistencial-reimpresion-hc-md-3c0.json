@@ -1,0 +1,19 @@
+{
+  "id": "Asistencial/Reimpresion HC",
+  "title": "Reimpresion HC",
+  "description": "",
+  "source": "@site/docs/Asistencial/Reimpresion HC.md",
+  "sourceDirName": "Asistencial",
+  "slug": "/Asistencial/Reimpresion HC",
+  "permalink": "/Asistencial/Reimpresion HC",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Adolecencia",
+    "permalink": "/Asistencial/Historia Clinica/PromocionYMantenimiento/Adolecencia"
+  }
+}

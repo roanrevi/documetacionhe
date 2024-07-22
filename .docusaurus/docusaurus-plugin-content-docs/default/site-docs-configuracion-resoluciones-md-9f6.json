@@ -1,0 +1,26 @@
+{
+  "id": "Configuración/Resoluciones",
+  "title": "Resoluciones",
+  "description": "Módulo dedicado a administración y parametrización de la información de las resoluciones agregando, editando e inactivando resoluciones.",
+  "source": "@site/docs/Configuración/Resoluciones.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Resoluciones",
+  "permalink": "/Configuración/Resoluciones",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Profesionales",
+    "permalink": "/Configuración/Profesionales"
+  },
+  "next": {
+    "title": "Cups",
+    "permalink": "/Configuración/Cups"
+  }
+}

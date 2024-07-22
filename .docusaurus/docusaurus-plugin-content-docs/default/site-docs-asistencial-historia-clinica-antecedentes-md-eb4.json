@@ -1,0 +1,26 @@
+{
+  "id": "Asistencial/Historia Clinica/Antecedentes",
+  "title": "Antecedentes",
+  "description": "Introducción",
+  "source": "@site/docs/Asistencial/Historia Clinica/Antecedentes.md",
+  "sourceDirName": "Asistencial/Historia Clinica",
+  "slug": "/Asistencial/Historia Clinica/Antecedentes",
+  "permalink": "/Asistencial/Historia Clinica/Antecedentes",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Anamnesis",
+    "permalink": "/Asistencial/Historia Clinica/Anamnesis"
+  },
+  "next": {
+    "title": "Hábitos de Gestion de Riesgo",
+    "permalink": "/Asistencial/Historia Clinica/Hábitos de Gestion de Riesgo"
+  }
+}

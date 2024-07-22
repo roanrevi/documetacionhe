@@ -1,0 +1,26 @@
+{
+  "id": "Configuración/Medicamentos",
+  "title": "Medicamentos",
+  "description": "Módulo dedicado a administración y parametrización de la información de los medicamentos agregandolos, editandolos y inactivandolos del software.",
+  "source": "@site/docs/Configuración/Medicamentos.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Medicamentos",
+  "permalink": "/Configuración/Medicamentos",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 11,
+  "frontMatter": {
+    "sidebar_position": 11
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Red prestadores",
+    "permalink": "/Configuración/Red Prestadores"
+  },
+  "next": {
+    "title": "Sectores Ciudades",
+    "permalink": "/Configuración/Sectores Ciudades"
+  }
+}

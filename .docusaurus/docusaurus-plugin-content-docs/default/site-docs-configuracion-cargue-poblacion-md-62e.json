@@ -1,0 +1,26 @@
+{
+  "id": "Configuración/Cargue Poblacion",
+  "title": "Cargue Población",
+  "description": "Módulo dedicado a la importación de la población previamente tabulada al software.",
+  "source": "@site/docs/Configuración/Cargue Poblacion.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Cargue Poblacion",
+  "permalink": "/Configuración/Cargue Poblacion",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 15,
+  "frontMatter": {
+    "sidebar_position": 15
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Sectores Prestador",
+    "permalink": "/Configuración/Sectores Prestador"
+  },
+  "next": {
+    "title": "Cargue de consulta no presencial",
+    "permalink": "/Configuración/Cargue de consulta no presencial"
+  }
+}

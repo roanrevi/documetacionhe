@@ -1,0 +1,26 @@
+{
+  "id": "Configuración/Contratos",
+  "title": "Contratos",
+  "description": "Módulo dedicado a administración y parametrización de la información de los contratos para su fácil manejo como, agregar cups, agregar contratos, editar contratos, inactivar contratos y exportarlos.",
+  "source": "@site/docs/Configuración/Contratos.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Contratos",
+  "permalink": "/Configuración/Contratos",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Sede",
+    "permalink": "/Configuración/Sede"
+  },
+  "next": {
+    "title": "Población",
+    "permalink": "/Configuración/Poblacion"
+  }
+}

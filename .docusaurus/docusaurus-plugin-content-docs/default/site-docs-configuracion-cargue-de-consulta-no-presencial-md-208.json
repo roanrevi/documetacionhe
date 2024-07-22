@@ -1,0 +1,26 @@
+{
+  "id": "Configuración/Cargue de consulta no presencial",
+  "title": "Cargue de consulta no presencial",
+  "description": "//",
+  "source": "@site/docs/Configuración/Cargue de consulta no presencial.md",
+  "sourceDirName": "Configuración",
+  "slug": "/Configuración/Cargue de consulta no presencial",
+  "permalink": "/Configuración/Cargue de consulta no presencial",
+  "draft": false,
+  "unlisted": false,
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 19,
+  "frontMatter": {
+    "sidebar_position": 19
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Cargue Población",
+    "permalink": "/Configuración/Cargue Poblacion"
+  },
+  "next": {
+    "title": "Parametrización CUPS Tiempos",
+    "permalink": "/Configuración/Parametrización CUPS Tiempos"
+  }
+}
